@@ -3,7 +3,7 @@
  "package": "torchsr",
  "version": "1.0.0",
  "title": "مكتبة torchsr للغة APL",
- "description": "مكتبة torchsr للغة APL. كلمات عربية للغة APL تلف حزمة torchsr.",
+ "description": "شبكات تكبير الصور في PyTorch بأسماء عربية: النماذج والتحويلات.",
  "entry": "torchsr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
