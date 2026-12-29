@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة torchsr للغة APL
 
 مكتبة torchsr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `torchsr`.
